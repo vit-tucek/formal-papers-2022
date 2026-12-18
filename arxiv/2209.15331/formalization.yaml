@@ -1,0 +1,129 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-2209.15331"
+  description: "Lean 4 formalization of \"Dirac inequality for highest weight Harish-Chandra modules II\" (arxiv:2209.15331), including an unconditional proof of Lemma 1.2 and the complete Cases 1–3 Dirac inequality analysis for e₆ and e₇."
+  authors:
+    - "Vít Tuček"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Dirac inequality for highest weight Harish-Chandra modules II"
+    authors:
+      - "Pavle Pandžić"
+      - "Ana Prlić"
+      - "Vladimír Souček"
+      - "Vít Tuček"
+    id: "arxiv:2209.15331"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC0-1.0"
+    license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    author_endorsement: "participated"
+    year: 2022
+    url: "https://arxiv.org/abs/2209.15331"
+    source_category: "arxiv"
+    arxiv: "2209.15331"
+    arxiv_version: "v1"
+    submitted_date: "2022-09-30"
+    updated_date: "2022-09-30"
+    doi: "10.7153/mia-2023-26-44"
+
+classification:
+  arxiv:
+    - "math.RT"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-papers"
+    relationship: "builds-on"
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  scope: "Complete unconditional formalization of Lemma 1.2 and all Cases 1–3 theorems and lemmas for e₆ (Section 2.1) and e₇ (Section 2.2) of arXiv:2209.15331v1."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+    - declaration: "Papers.arxiv_2209_15331.gen_prv_general"
+      file: "Papers/arxiv_2209_15331/Basic.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_2209_15331.E6.gen_prv"
+      file: "Papers/arxiv_2209_15331/E6Setup.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_2209_15331.E6.case1_part1"
+      file: "Papers/arxiv_2209_15331/E6Case1.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_2209_15331.E6.case1_part2"
+      file: "Papers/arxiv_2209_15331/E6Case1.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_2209_15331.E6.case1_part3"
+      file: "Papers/arxiv_2209_15331/E6Case1.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_2209_15331.E6.case2_part1"
+      file: "Papers/arxiv_2209_15331/E6Case2.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_2209_15331.E6.case2_part2"
+      file: "Papers/arxiv_2209_15331/E6Case2.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_2209_15331.E6.case2_part3"
+      file: "Papers/arxiv_2209_15331/E6Case2.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_2209_15331.E6.second_schmid_e6"
+      file: "Papers/arxiv_2209_15331/E6Case3.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_2209_15331.E6.first_schmid_e6"
+      file: "Papers/arxiv_2209_15331/E6Case3.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_2209_15331.E6.case3_e6"
+      file: "Papers/arxiv_2209_15331/E6Case3.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_2209_15331.E7.gen_prv"
+      file: "Papers/arxiv_2209_15331/E7Setup.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_2209_15331.E7.case1_part1"
+      file: "Papers/arxiv_2209_15331/E7Case1.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_2209_15331.E7.case1_part2"
+      file: "Papers/arxiv_2209_15331/E7Case1.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_2209_15331.E7.case1_part3"
+      file: "Papers/arxiv_2209_15331/E7Case1.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_2209_15331.E7.case1_part4"
+      file: "Papers/arxiv_2209_15331/E7Case1.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_2209_15331.E7.case2_part1"
+      file: "Papers/arxiv_2209_15331/E7Case2.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_2209_15331.E7.case2_part2"
+      file: "Papers/arxiv_2209_15331/E7Case2.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_2209_15331.E7.case2_part3"
+      file: "Papers/arxiv_2209_15331/E7Case2.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_2209_15331.E7.third_schmid_e7"
+      file: "Papers/arxiv_2209_15331/E7Case3.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_2209_15331.E7.bs20"
+      file: "Papers/arxiv_2209_15331/E7Case3.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_2209_15331.E7.second_schmid_e7"
+      file: "Papers/arxiv_2209_15331/E7Case3.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_2209_15331.E7.first_schmid_e7"
+      file: "Papers/arxiv_2209_15331/E7Case3.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_2209_15331.E7.case3_e7"
+      file: "Papers/arxiv_2209_15331/E7Case3.lean"
+      sorry_count: 0
+
+review:
+  status: "agent-reviewed"
